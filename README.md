@@ -2,7 +2,7 @@
 
 ---
 
-[Email](mailto:Khadaahmed333@gmail.com) • [LinkedIn](https://linkedin.com/in/your-profile) • [GitHub](https://github.com/khada217)
+[Email](mailto:Khadaahmed333@gmail.com) • [GitHub](https://github.com/khada217)
 
 ---
 
@@ -140,9 +140,7 @@ mindmap
 ## 🤝 Let's Connect
 
 - Email: [Khadaahmed333@gmail.com](mailto:Khadaahmed333@gmail.com)
-- LinkedIn: https://linkedin.com/in/your-profile
 - GitHub: https://github.com/khada217
-- Twitter: https://twitter.com/yourhandle
 
 ---
 
